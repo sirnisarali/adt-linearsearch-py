@@ -1,0 +1,11 @@
+list = [12, 4, 8, 10, 3, 5, 9, 7, 1, 2]
+isFound = False
+value = int(input("Enter a value:"))
+for i in range(10):
+    if value == list[i]:
+        print(f"Value found at index {i+1}")
+        isFound = True
+        break
+
+if isFound == False:
+    print("Value not found in list.")
